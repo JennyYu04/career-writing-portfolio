@@ -1,12 +1,12 @@
 # FOMC NLP & Treasury Yield Prediction
 
-[Portfolio home](../../README.md) · [Reproduce Part 4](REPRODUCIBILITY.md)
+[Portfolio home](../../README.md) · [Run the synthetic example](REPRODUCIBILITY.md#quick-start) · [Original study requirements](REPRODUCIBILITY.md#original-study)
 
 **Research question.** Does the level or change in FOMC statement tone improve estimates of announcement-day changes in the two-year U.S. Treasury yield beyond the announced policy-rate adjustment?
 
 **Finding.** Dictionary tone offered no consistent incremental value across the 134-meeting common sample. In daily fixed OLS, the tone-change model lowered test MAE by 0.008 bp relative to the rate-only model and raised validation MAE by 0.006 bp. A 30-minute extension using MP1 found a positive in-sample surprise–yield association, while the zero-change benchmark beat all three MP1 specifications on both test error measures.
 
-**My role.** I was responsible for Part 4, the financial modeling and evaluation workstream. I compared the rate-only and tone-augmented specifications, checked results across estimators and benchmarks, and investigated whether the choice of policy variable and event window affected the interpretation. The study uses the team’s upstream statement collection and tone scores.
+**My role.** I led the financial modeling and evaluation of two-year yield changes. I compared the rate-only and tone-augmented specifications, checked results across estimators and benchmarks, and investigated whether the choice of policy variable and event window affected the interpretation. The study uses the team’s upstream statement collection and tone scores.
 
 ## Economic motivation
 

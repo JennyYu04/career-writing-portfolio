@@ -17,7 +17,18 @@ The study also examines futures-implied surprises and intraday yields. A [standa
 **How can an analyst tell whether a reported number belongs to the right fiscal period?** I led the Agentic Backbone team and contributed to the demo, reproducibility documentation and review of the retrieval workflow. Our case study follows a question from initial routing to the filing excerpt that supports the answer.
 
 [Explore the architecture](projects/financial-agent/README.md#system-architecture) · [Review the test results](projects/financial-agent/README.md#evaluation-and-verified-results)
+## [Multi-asset allocation across market regimes](projects/multi-asset/README.md)
+
+I compared four- and eight-regime portfolios across equities, bonds and commodities. The eight-regime backtest led by 79 basis points annualized. A separate simulation explores how trading costs can reverse a small return advantage.
+
+[Review the backtest](projects/multi-asset/README.md) · [Run the turnover experiment](projects/multi-asset/demo.py)
+
+## [Rural education subsidies and educational attainment](projects/education-did/README.md)
+
+My undergraduate thesis linked policy rollout to birth cohorts in 12,016 CFPS observations. I used cohort difference-in-differences in Stata to study how the estimated gap changed when I allowed for different underlying provincial trends.
+
+[Read the identification strategy](projects/education-did/README.md) · [Run the simulated DID example](projects/education-did/demo.py)
 
 ---
 
-These projects grew out of coursework at Columbia University, including the Career-Relevant Writing Portfolio. The case studies distinguish my contributions from shared team work and document which materials are publicly available.
+The FOMC and financial agent projects grew out of coursework at Columbia University. The allocation and education studies draw on earlier work. Public coding examples use simulated data and are labeled separately from empirical findings.

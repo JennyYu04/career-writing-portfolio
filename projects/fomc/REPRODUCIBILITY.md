@@ -1,6 +1,21 @@
-# Reproduce the FOMC Part 4 analysis
+# FOMC yield analysis | Replication notes
 
 [FOMC case study](README.md) · [Portfolio home](../../README.md)
+
+## Quick start
+
+Download [synthetic_ols.py](synthetic_ols.py) and run these commands from its folder with Python 3.10 or later.
+
+```bash
+python -m pip install numpy
+python synthetic_ols.py
+```
+
+The script simulates 135 events and drops the first event to compute the change in tone. It trains on 79 events, validates on 23 and tests on 32. The eight output rows compare a zero-change benchmark and three OLS specifications across the two evaluation periods.
+
+The simulation sets the true contribution of tone to zero. Compare validation and test errors to see how small apparent gains can arise by chance. These simulated values are separate from the empirical results in the case study.
+
+## Original study
 
 The modeling stage starts from the team’s scored statement export. The portfolio reports aggregate results. Exact reruns require the approved project snapshots listed below.
 
